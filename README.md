@@ -1,94 +1,136 @@
-<h1 align="center">Hi 👋, I'm Ayushi Bhalerao</h1>
-<h3 align="center">A Student exploring the world of Technology</h3>
+<div align="center">
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=AYUSHI_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+# 👋 Hello, I'm Ayushi Bhalerao
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=AYUSHI_USERNAME" alt="trophies" />
-  </a>
-</p>
+### Full-Stack Developer | ML Enthusiast | Open Source Contributor
 
-- 🔭 I’m currently working on **Web Development Projects**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Righteous&size=30&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=100&lines=Welcome+to+My+Digital+Space;Building+Tomorrow's+Solutions;Crafting+Code%2C+Creating+Impact)](https://git.io/typing-svg)
 
-- 🌱 I’m currently learning **Machine Learning & Backend Development**
+</div>
 
-- 🤝 I’m looking to collaborate on **Open Source Projects**
+---
 
-- 📫 How to reach me: **ayushi@example.com**
+<div align="center">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <!-- Add icons/links if needed -->
-</p>
+### 📊 Profile Views & Achievements
+![Profile Views](https://komarev.com/ghpvc/?username=ayushicodelib&label=Profile%20Views&color=00D9FF&style=flat-square&logo=github)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
+</div>
 
-  <a href="https://angular.io" target="_blank" rel="noreferrer"> 
-    <img src="https://angular.io/assets/images/logos/angular/angular.svg" width="40" height="40"/> 
-  </a>
+---
 
-  <a href="https://appwrite.io" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" width="40" height="40"/> 
-  </a>
+## 🚀 About Me
 
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/>
-  </a>
+I'm a passionate **technology enthusiast** and **developer** on a mission to build scalable, impactful solutions. Currently exploring the intersections of **Web Development**, **Machine Learning**, and **Cloud Technologies**.
 
-  <a href="https://azure.microsoft.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="40" height="40"/>
-  </a>
+<table>
+<tr>
+<td width="50%">
 
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" width="40" height="40"/> 
-  </a>
+### 🎯 Current Focus
+- 🔭 Building **innovative web applications**
+- 🌱 Mastering **Machine Learning & AI**
+- 🚀 Developing **backend systems at scale**
+- 📚 Exploring **cloud architecture**
 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="40" height="40"/> 
-  </a>
+</td>
+<td width="50%">
 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/> 
-  </a>
+### 💼 Let's Connect
+- 🤝 Open to **collaborations** on OSS projects
+- 💡 Interested in **challenging problems**
+- 📖 Always learning and growing
+- 📧 Reach out: **ayushi@example.com**
 
-  <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://www.chartjs.org/media/logo-title.svg" width="40" height="40"/> 
-  </a>
+</td>
+</tr>
+</table>
 
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" height="40"/> 
-  </a>
+---
 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/> 
-  </a>
+## 🛠️ Tech Stack
 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/> 
-  </a>
+### Languages
+<div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="50" height="50"/>
+</div>
 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/> 
-  </a>
+### Frameworks & Tools
+<div align="center">
+  <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="50" height="50"/>
+  <img src="https://www.chartjs.org/media/logo-title.svg" alt="Chart.js" width="50" height="50"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="50" height="50"/>
+</div>
 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" height="40"/> 
-  </a>
+### Cloud & Platforms
+<div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="50" height="50"/>
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="50" height="50"/>
+  <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="Appwrite" width="50" height="50"/>
+  <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="50" height="50"/>
+</div>
 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/> 
-  </a>
+---
 
-</p>
+## 📈 GitHub Statistics
 
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=AYUSHI_USERNAME&show_icons=true&locale=en&layout=compact" alt="top languages" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ayushicodelib&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ayushicodelib&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+</div>
 
-<p>&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=AYUSHI_USERNAME&show_icons=true&locale=en" alt="github stats" />
-</p>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ayushicodelib&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+</div>
+
+---
+
+## 🏆 Achievements & Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ayushicodelib&theme=tokyonight&no-frame=true&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+</div>
+
+---
+
+## 📌 Featured Projects
+
+Coming soon! Check back for showcase of my best work.
+
+---
+
+## 📝 Latest Activity
+
+- ⭐ Contributing to open-source projects
+- 🔧 Building full-stack applications
+- 📚 Continuous learning in ML & AI
+- 🚀 Exploring cloud-native development
+
+---
+
+## 💬 Get In Touch
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayushi@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushicodelib)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ If you like my work, feel free to star my repositories!
+
+**Made with ❤️ by Ayushi Bhalerao**
+
+</div>
