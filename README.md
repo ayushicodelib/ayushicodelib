@@ -85,8 +85,39 @@ I'm a passionate **technology enthusiast** and **developer** on a mission to bui
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ayushicodelib&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
 </div>
 
+---
+
+## 🔥 Contribution Streak
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ayushicodelib&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+  <h3>🎯 Current Streak Performance</h3>
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ayushicodelib&theme=tokyonight&hide_border=true&stroke=00D9FF" alt="GitHub Streak Stats" width="70%" />
+  
+  <br/><br/>
+  
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <strong>🔥 Current Streak</strong><br/>
+        <sub>Days of continuous commits</sub>
+      </td>
+      <td align="center" width="33%">
+        <strong>📊 Total Contributions</strong><br/>
+        <sub>All-time commit history</sub>
+      </td>
+      <td align="center" width="33%">
+        <strong>⚡ Longest Streak</strong><br/>
+        <sub>Best personal record</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <h3>📅 Activity Graph</h3>
+  
+  [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ayushicodelib&bg_color=000000&color=00D9FF&line=00D9FF&point=FFFFFF&hide_border=true&theme=tokyo-night)](https://github.com/ashutosh00)
 </div>
 
 ---
